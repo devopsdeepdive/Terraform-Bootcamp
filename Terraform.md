@@ -26,3 +26,6 @@ How we can create resource and manage infra Terraform:
    terraform apply
    terraform destory:
 
+day3:
+output values
+variable
